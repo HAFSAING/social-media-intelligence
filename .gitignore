@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Data and temporary files
+data/
+tmp/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Elasticsearch / Kibana exports
+*.ndjson.tmp

@@ -1,0 +1,52 @@
+{
+  "mappings": {
+    "properties": {
+      "post_id": {
+        "type": "keyword"
+      },
+      "author": {
+        "type": "keyword"
+      },
+      "author_handle": {
+        "type": "keyword"
+      },
+      "text": {
+        "type": "text"
+      },
+      "cleaned_text": {
+        "type": "text"
+      },
+      "language": {
+        "type": "keyword"
+      },
+      "created_at": {
+        "type": "date"
+      },
+      "source": {
+        "type": "keyword"
+      },
+      "operation": {
+        "type": "keyword"
+      },
+      "sentiment": {
+        "type": "keyword"
+      },
+      "sentiment_scores": {
+        "properties": {
+          "positive": {
+            "type": "float"
+          },
+          "negative": {
+            "type": "float"
+          },
+          "neutral": {
+            "type": "float"
+          },
+          "compound": {
+            "type": "float"
+          }
+        }
+      }
+    }
+  }
+}
